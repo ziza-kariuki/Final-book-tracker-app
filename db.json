@@ -1,0 +1,12 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Hobbit",
+      "description": "A fantasy novel by John.R.R. Tolkien.",
+      "category": "Fantasy",
+      "status": "Completed",
+      "image": "https://embed.cdn.pais.scholastic.com/v1/channels/tso/products/identifiers/isbn/9780345534835/primary/renditions/700"
+    }
+  ]
+}
