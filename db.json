@@ -3,10 +3,48 @@
     {
       "id": "1",
       "title": "The Hobbit",
-      "description": "A fantasy novel by John.R.R. Tolkien.",
+      "description": "A tale of adventure undertaken by a company of dwarves, in search of dragon-guarded gold",
+      "author": "John.R.R. Tolkien",
       "category": "Fantasy",
       "status": "Completed",
       "image": "https://embed.cdn.pais.scholastic.com/v1/channels/tso/products/identifiers/isbn/9780345534835/primary/renditions/700"
+    },
+    {
+      "id": "2",
+      "title": "Atomic Habits",
+      "description": "A practical guide on how to break bad behaviors and build good ones.",
+      "author": "James Clear",
+      "category": "Self-Help",
+      "status": "Reading",
+      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1655988385l/40121378.jpg"
+    },
+    {
+      "id": "3",
+      "title": "How the Body Works",
+      "description": "A visual anatomy guide explaining cells, body systems and brain functions.",
+      "author": "Dorling Kindersley",
+      "category": "Science/Anatomy",
+      "status": "Start Reading",
+      "image": "https://m.media-amazon.com/images/I/71CmZkHlv0L._UF1000,1000_QL80_.jpg"
+    },
+    {
+      "id": "3VSgdakfp_4"
+    },
+    {
+      "id": "UPNxqkjEZ-Y"
+    },
+    {
+      "id": "Apm7tLV6hsI"
+    },
+    {
+      "id": "ipcEOPmaNfg"
+    },
+    {
+      "id": "yNXkkzVoYxs"
+    },
+    {
+      "id": "lVgcx9aFgro"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
